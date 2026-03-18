@@ -1,0 +1,20 @@
+# === Compiled files ===
+*.o
+*.obj
+*.exe
+*.out
+
+# === Build directories ===
+build/
+bin/
+out/
+
+# === Node.js / JS ===
+node_modules/
+npm-debug.log
+yarn.lock
+
+# === OS / IDE files ===
+.DS_Store
+Thumbs.db
+.vscode/

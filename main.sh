@@ -1,0 +1,1 @@
+bash /usercode/FILESYSTEM/.project/run_solution.sh
